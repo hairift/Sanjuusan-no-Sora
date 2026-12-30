@@ -1,7 +1,5 @@
 # Buku perjalanan
 
-> **Paket Windows sedang diunggah.** Rilis v0.13.0 hanya memuat kode. Petunjuk bermain berlaku setelah ZIP Windows tersedia.
-
 [Beranda](README.md) · [Kendali](#kendali-dan-simpanan) · [Senjata](#senjata) · [Misi](#dua-pengelana) · [Galeri](Galeri.md)
 
 ## Kendali dan simpanan
@@ -144,7 +142,7 @@ Jika meninggalkan wilayah sebelum jalan aman, seluruh kelompok kembali. Setelah 
 
 | Gejala | Langkah pemeriksaan |
 |---|---|
-| Tidak ada Sanjuusan.exe | Pastikan nama ZIP berakhir dengan Windows-x64.zip. Periksa [daftar rilis](https://github.com/hairift/Sanjuusan-no-Sora/releases) dan ekstrak seluruh isinya. |
+| Tidak ada Sanjuusan.exe | Pastikan nama ZIP berakhir dengan Windows-x64.zip. Unduh [paket pemain](https://github.com/hairift/Sanjuusan-no-Sora/releases/download/v0.13.0-windows/Sanjuusan-no-Sora-0.13.0-Windows-x64.zip) dan ekstrak seluruh isinya. |
 | Hanya Torifune yang tersedia | Periksa bahwa folder `Peta` berada tepat di sebelah folder `Hasil`. Ekstrak kembali bila ada berkas yang hilang. |
 | Pengelana tersangkut | Tekan **Home** untuk kembali ke pijakan awal atau gunakan **M** untuk memilih tujuan baru. |
 | Gerbang belum bisa dilewati | Tunggu di dekat lingkaran hijau hingga tujuan siap. Menjauh membatalkan persiapan. |

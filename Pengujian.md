@@ -27,6 +27,8 @@ Uji gerbang memeriksa pijakan asal dan tujuan, jangkauan gerbang balik bila ters
 
 Pemeriksa mencocokkan ukuran dan CRC setiap berkas aplikasi serta peta dengan arsip acuan. Ia membaca ulang isi ZIP, memeriksa SHA-256 lalu mengekstrak ke direktori terpisah. Uji otomatis menjalankan Sanjuusan.exe dari salinan itu pada 1024 × 576 dengan Direct3D 11 dan keluaran audio dimatikan. Pemeriksaan klip dialog menguji ketersediaan data. Hasil uji dengar berasal dari sesi terpisah.
 
+Hasil salinan ZIP pemain pada 30 Desember 2026 mencakup 33 dari 33 wilayah, kalender, 104 klip untuk sembilan tokoh, 108 pemicu tanpa kegagalan dan 12 dari 12 kombinasi pilihan. Pemeriksa juga menemukan catatan kinerja untuk setiap wilayah.
+
 ## Batas pratinjau
 
 Gerakan jari, pakaian, ekspresi dan pose berkuda masih sederhana. Sebagian dekorasi tanpa tabrakan bisa ditembus panah. Peta lokal bergantung pada geometri yang sudah dimuat. Pergantian wilayah bisa menampilkan layar muat. Radeon Vega 8 dipakai dalam pengujian lokal. Spesifikasi minimum belum diukur di perangkat lain.

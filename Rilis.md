@@ -1,10 +1,8 @@
 # Sanjuusan no Sora 0.13.0
 
-> **Paket Windows sedang diunggah.** Rilis v0.13.0 hanya memuat kode. Petunjuk bermain berlaku setelah ZIP Windows tersedia.
+## [Pratinjau Windows 64 bit](https://github.com/hairift/Sanjuusan-no-Sora/releases/tag/v0.13.0-windows)
 
-## [Pratinjau Windows 64 bit](https://github.com/hairift/Sanjuusan-no-Sora/releases)
-
-[Daftar rilis](https://github.com/hairift/Sanjuusan-no-Sora/releases) · [Cara bermain](README.md#cara-bermain-di-windows)
+[Unduh ZIP pemain](https://github.com/hairift/Sanjuusan-no-Sora/releases/download/v0.13.0-windows/Sanjuusan-no-Sora-0.13.0-Windows-x64.zip) · [Cara bermain](README.md#cara-bermain-di-windows)
 
 Paket berisi aplikasi Windows, 33 wilayah, suara, panduan luring dan atribusi. Aplikasi dan data dunia sama dengan versi 0.13.0 yang diuji secara lokal. Edisi ini menambahkan kemasan pemain dan galeri publik.
 

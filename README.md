@@ -1,10 +1,8 @@
 ![Kaligrafi Sanjuusan no Sora](Dokumentasi/Logo.svg)
 
-> **Paket Windows sedang diunggah.** Rilis v0.13.0 hanya memuat kode. Petunjuk bermain berlaku setelah ZIP Windows tersedia.
-
 # Sanjuusan no Sora
 
-**[Pantau rilis Windows 64 bit](https://github.com/hairift/Sanjuusan-no-Sora/releases)**　[Halaman rilis](https://github.com/hairift/Sanjuusan-no-Sora/releases)　[Panduan bermain](Panduan.md)
+**[Unduh game untuk Windows 64 bit · ZIP 1,90 GB](https://github.com/hairift/Sanjuusan-no-Sora/releases/download/v0.13.0-windows/Sanjuusan-no-Sora-0.13.0-Windows-x64.zip)**　[Halaman rilis](https://github.com/hairift/Sanjuusan-no-Sora/releases/tag/v0.13.0-windows)　[Panduan bermain](Panduan.md)
 
 **Pratinjau 0.13.0**　·　RPG dunia terbuka　·　Unity 6000.7.1f1　·　Muhammad Arif Triyana
 
