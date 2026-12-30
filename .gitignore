@@ -1,0 +1,8 @@
+*
+!*/
+!*.cs
+!*.shader
+!*.md
+!Alat/*.py
+!LICENSE
+!.gitignore
