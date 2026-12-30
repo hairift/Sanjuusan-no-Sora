@@ -19,3 +19,14 @@ Uji mandiri memeriksa data perjalanan, penolakan bukti yang tidak lengkap dan pe
 Uji interior memeriksa arah dari ambang menuju titik di dalam ruangan. Kapsul dengan jari-jari 29 cm melewati paling banyak tujuh lajur sejajar. Pada 998 titik, pendekatan ini belum menemukan akses bebas. Jalur berbelok dan tangga membutuhkan pemeriksaan terpisah. Hasil tidak membuktikan semua ruangan bisa dimasuki.
 
 Uji gerbang memeriksa pijakan asal dan tujuan, jangkauan gerbang balik bila tersedia, dan status pengendara. Penyiapan di latar memberi kesempatan pemain untuk bergerak. Peralihan singkat masih bisa terasa setelah tujuan siap. Hasil pengukuran berasal dari satu laptop dan bukan jaminan kinerja pada semua perangkat.
+
+
+## Paket Windows untuk pemain
+
+[Sidik dan ukuran ZIP](Rilis.md) · [Cara melaporkan masalah](Panduan.md#jika-ada-kendala)
+
+Pemeriksa mencocokkan ukuran dan CRC setiap berkas aplikasi serta peta dengan arsip acuan. Ia membaca ulang isi ZIP, memeriksa SHA-256 lalu mengekstrak ke direktori terpisah. Uji otomatis menjalankan Sanjuusan.exe dari salinan itu pada 1024 × 576 dengan Direct3D 11 dan keluaran audio dimatikan. Pemeriksaan klip dialog menguji ketersediaan data. Hasil uji dengar berasal dari sesi terpisah.
+
+## Batas pratinjau
+
+Gerakan jari, pakaian, ekspresi dan pose berkuda masih sederhana. Sebagian dekorasi tanpa tabrakan bisa ditembus panah. Peta lokal bergantung pada geometri yang sudah dimuat. Pergantian wilayah bisa menampilkan layar muat. Radeon Vega 8 dipakai dalam pengujian lokal. Spesifikasi minimum belum diukur di perangkat lain.

@@ -6,3 +6,11 @@
 !Alat/*.py
 !LICENSE
 !.gitignore
+
+!Dokumentasi/Logo.svg
+!Dokumentasi/Tangkapan/*.png
+!Dokumentasi/Pose/*.png
+!Dokumentasi/LISENSI-GENSOKYO
+!Dokumentasi/KAYKIT.txt
+!Dokumentasi/KENNEY.txt
+!Dokumentasi/YUJI.txt

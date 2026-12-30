@@ -1,15 +1,23 @@
-# Kredit dan batas distribusi
+# Sumber dan perubahan
 
-Pengembang dan pemegang hak atas kontribusi asli adalah Muhammad Arif Triyana. Hak atas materi pihak ketiga tetap berada pada pemilik masing-masing. [Ketentuan kode](LICENSE) berlaku untuk kontribusi asli.
+Sanjuusan no Sora adalah proyek kuliah independen Muhammad Arif Triyana. Sebagian latar berasal dari karya penggemar [Touhou Project](https://touhou-project.news/guidelines_en/) milik ZUN dan Team Shanghai Alice. Proyek ini tidak berafiliasi dengan pengembang resmi.
 
-Versi lokal adalah karya penggemar independen. Repositori publik hanya memuat kode dan dokumentasi teknis. Riwayat kerja lokal, berkas pemain, peta, navigasi, hasil render, audio, model dan aset biner dikecualikan.
+| Sumber | Pemakaian di pratinjau | Ketentuan |
+|---|---|---|
+| [Chaotic Pendulum, Gensokyo 3D](https://github.com/Chaotic-Pendulum/Gensokyo-3D) | Galeri, indeks, navigasi, data pijakan dan geometri 33 wilayah. Tepi Ladang Selatan memakai rumpun padi 谷田 &#124; 穂.047 dan 谷田 &#124; 穂.049 dari Botanical Library serta batu G12c 橋台 dari Terrain Junctions. Transformasi dan warna dasar disesuaikan. Konversi sumbu, warna dan bentuk ke format Unity. Bunga dari objek `G07H_守门葵_1` di Taman Matahari disederhanakan menjadi 22.013 segitiga. Lampion dari `W12D · 置行燈` di Sungai Sanzu dipakai di festival. | [MIT untuk kontribusi pembuat](Dokumentasi/LISENSI-GENSOKYO), [catatan hak lain](Dokumentasi/CATATAN-GENSOKYO.md) |
+| [Wildfire Games, 0 A.D.](https://github.com/0ad/0ad/blob/master/LICENSE.txt) | [Derap kuda](https://github.com/0ad/0ad/tree/master/binaries/data/mods/public/audio/actor/mounted/movement) mstep110 hingga mstep113. [Cuaca](https://github.com/0ad/0ad/tree/master/binaries/data/mods/public/audio/ambient/weather) rain_12, thunder_10, windleaves_10 dan windgust_11. Delapan OGG asli, tanpa suntingan. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| [VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/) | 104 klip sulih suara berbahasa Jepang. Naskah asli proyek, tempo dan nada disesuaikan, volume dinormalkan. | [Ketentuan VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/term/) dan [VOICEVOX](https://voicevox.hiroshiba.jp/term/). Sertakan kredit VOICEVOX Nemo saat menggunakan suara dan jangan gunakan untuk pelatihan model. |
+| [Mint, katalog 20 model](Dokumentasi/Model.md) | Dua pengelana, Kage, enam NPC, Kaoru, satu model perampok, delapan senjata dan anak panah. Konversi model dan pemasangan tulang di Unity. Bayang menggunakan model perampok dengan perubahan skala dan warna. Tiga lawan dalam ronda Jalan Kuil memakai ulang model yang sama dengan dua variasi warna. | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Kay Lousberg, KayKit Adventurers 1.0](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0) | Prototipe awal yang sudah diganti. Rogue, Mage, Knight, Barbarian. Pilihan animasi dan perlengkapan dikonversi ke FBX. | [CC0](Dokumentasi/KAYKIT.txt) |
+| [EpicBattle_J, PeriTune](https://peritune.com/blog/2021/09/16/epicbattle_j/) | Musik tempur oleh Sei Mutsuki, OGG versi berulang tahun 2021. Volume dibaurkan di Unity. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [ketentuan pembuat](https://peritune.com/about/) |
+| [Otogi4, PeriTune](https://peritune.com/blog/2020/04/01/otogi4/) | Musik latar, konversi MP3 ke OGG. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [ketentuan pembuat](https://peritune.com/about/) |
+| [Kenney, Interface Sounds](https://kenney.nl/assets/interface-sounds) | Bunyi menu, penyimpanan, pergantian tokoh dan notifikasi. [Salinan sumber](https://github.com/Calinou/kenney-interface-sounds) | [CC0](Dokumentasi/KENNEY.txt) |
+| [Horse oleh Polyfork](https://polyfork.dev/asset/horse-base) | Tunggangan prototipe awal yang sudah diganti, dikonversi dari GLB ke FBX dengan tiga animasi dan warna titik. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Mito551, Minetest Game](https://github.com/luanti-org/minetest_game/tree/master/mods/default/sounds) | Langkah di kayu, rumput dan kerikil. Dua berkas OGG asli per bahan, nomor 1 dan 2. [Kredit sumber](https://github.com/luanti-org/minetest_game/blob/master/mods/default/README.md#L292) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| [artisticdude, RPG Sound Pack](https://opengameart.org/content/rpg-sound-pack) | Enam berkas WAV asli. swing, swing2, swing3, sword-unsheathe, metal-small1 dan magic1. | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
-| Sumber versi lokal | Penggunaan |
-|---|---|
-| [Gensokyo 3D, Chaotic Pendulum](https://github.com/Chaotic-Pendulum/Gensokyo-3D) | Dunia dan geometri. Lihat [pedoman karya penggemar](https://touhou-project.news/guidelines_en/) |
-| [Mint](https://mint.gg/) dan [KayKit](https://kaylousberg.com/) | Model dan perlengkapan |
-| [VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/term/) | Suara bahasa Jepang |
-| [PeriTune](https://peritune.com/about/) | Otogi4 dan EpicBattle_J |
-| [0 A.D.](https://github.com/0ad/0ad), [Minetest Game](https://github.com/luanti-org/minetest_game), [Kenney](https://kenney.nl/assets/interface-sounds), [artisticdude](https://opengameart.org/content/rpg-sound-pack) | Efek lingkungan, gerak dan antarmuka |
+Kaligrafi judul, logo dokumentasi dan ikon Windows menggunakan [Yuji Syuku](https://github.com/Kinutafontfactory/Yuji) dari The Yuji Project Authors. Subset huruf disajikan oleh Google Fonts dengan [SIL OFL 1.1](Dokumentasi/YUJI.txt).
 
-Kredit terperinci dan salinan pemberitahuan materi disimpan bersama paket lokal.
+Dokumen asli pihak ketiga dipertahankan sesuai bahasa sumbernya. Hak atas karakter, dunia, dan musik asli Touhou tetap berada pada pemiliknya. [Pedoman resmi distribusi karya penggemar](https://touhou-project.news/guidelines_en/) menyebut saluran yang menyediakan konten resmi atau diberi izin oleh ZUN. GitHub tidak tercantum sebagai contoh. Cakupan publikasi paket berisi dunia Touhou melalui GitHub belum terkonfirmasi. Lisensi proyek hanya berlaku untuk kontribusi asli Muhammad Arif Triyana.
+
+Kedua lagu PeriTune terbit sebelum Maret 2026. [Ketentuan PeriTune](https://peritune.com/about/) mempertahankan CC BY 4.0 untuk periode itu. Kredit musik, suara, model dan dunia harus disertakan saat memindahkan salinan. VOICEVOX Nemo menyediakan suara, sedangkan penulisan cerita dan terjemahan merupakan bagian proyek ini.
